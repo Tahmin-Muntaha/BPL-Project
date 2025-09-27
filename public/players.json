@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "player-image": "https://cricfrenzy.com/public/storage/images/7-2025/cf_TkZwtWle.jpg",
+    "player-name": "Mustafizur Rahman",
+    "player-country": "Bangladesh",
+    "playing-role": "Bowler",
+    "rating": 8.7,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Left-arm fast-medium",
+    "price": "USD 120,000"
+  },
+  {
+    "id": 2,
+    "player-image":"https://i.pinimg.com/564x/79/92/d7/7992d7c9ecf9aaf1e8c353c34b92c41e.jpg",
+    "player-name": "Shakib Al Hasan",
+    "player-country": "Bangladesh",
+    "playing-role": "All-rounder",
+    "rating": 9.5,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Left-arm orthodox",
+    "price": "USD 200,000"
+  },
+  {
+    "id": 3,
+    "player-image": "https://static.cricbuzz.com/a/img/v1/i1/c589087/soumya-sarkar-set-to-miss-the-third-t20i-against-west-indies.jpg?d=low&p=det",
+    "player-name": "Soumya Sarkar",
+    "player-country": "Bangladesh",
+    "playing-role": "Batsman",
+    "rating": 7.8,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Right-arm medium",
+    "price": "USD 90,000"
+  },
+  {
+    "id": 4,
+    "player-image": "https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/807051129001/a61a5bc1-ccc2-45d4-bf1c-d9093aaffe31/dd868e39-626d-40c5-ab1e-5b82ef4a9adc/3029x1704/match/image.jpg",
+    "player-name": "Andre Russell",
+    "player-country": "West Indies",
+    "playing-role": "All-rounder",
+    "rating": 9.1,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm fast",
+    "price": "USD 180,000"
+  },
+  {
+    "id": 5,
+    "player-image": "https://yorkshireccc.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2019/11/20191108092543_GettyImages-1186243206-1024x683.jpg.webp",
+    "player-name": "Dawid Malan",
+    "player-country": "England",
+    "playing-role": "Batsman",
+    "rating": 8.3,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "N/A",
+    "price": "USD 150,000"
+  },
+  {
+    "id": 6,
+    "player-image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Paul_Stirling.jpg",
+    "player-name": "Paul Stirling",
+    "player-country": "Ireland",
+    "playing-role": "All-rounder",
+    "rating": 7.9,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm offbreak",
+    "price": "USD 110,000"
+  },
+  {
+    "id": 7,
+    "player-image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQGFZR2cWNbwzFiRyFbwDfbNmLHJ9KqBy6Gw&s",
+    "player-name": "Haider Ali",
+    "player-country": "Pakistan",
+    "playing-role": "Batsman",
+    "rating": 8.1,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "N/A",
+    "price": "USD 95,000"
+  },
+  {
+    "id": 8,
+    "player-image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVw3UXISlvDSDAy1LSOsl0WgNPTfN48P4vw&s",
+    "player-name": "Shamim Hossain",
+    "player-country": "Bangladesh",
+    "playing-role": "All-rounder",
+    "rating": 7.6,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Right-arm offbreak",
+    "price": "USD 85,000"
+  },
+  {
+    "id": 9,
+    "player-image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_800,q_50/lsci/db/PICTURES/CMS/394400/394486.jpg",
+    "player-name": "Ryan Burl",
+    "player-country": "Zimbabwe",
+    "playing-role": "Batsman",
+    "rating": 7.5,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Right-arm legbreak",
+    "price": "USD 70,000"
+  },
+  {
+    "id": 10,
+    "player-image": "https://cricketbangladesh.info/wp-content/uploads/2023/09/Mohammad-Naim-Sheikh.jpg",
+    "player-name": "Mohammad Naim",
+    "player-country": "Bangladesh",
+    "playing-role": "Batsman",
+    "rating": 7.2,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "N/A",
+    "price": "USD 60,000"
+  },
+  {
+    "id": 11,
+    "player-image": "https://cricfrenzy.com/public/storage/images/3-2025/1T0675Gfa6Babf64czd4xV67.PNG",
+    "player-name": "Tamim Iqbal",
+    "player-country": "Bangladesh",
+    "playing-role": "Batsman",
+    "rating": 8.4,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "N/A",
+    "price": "USD 130,000"
+  },
+  {
+    "id": 12,
+    "player-image": "https://pbs.twimg.com/profile_images/1181450736200060929/ibu_otes_400x400.jpg",
+    "player-name": "Mahmudullah",
+    "player-country": "Bangladesh",
+    "playing-role": "All-rounder",
+    "rating": 8.0,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm offbreak",
+    "price": "USD 105,000"
+  }
+]
